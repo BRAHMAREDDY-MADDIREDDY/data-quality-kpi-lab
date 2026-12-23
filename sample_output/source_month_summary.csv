@@ -1,0 +1,5 @@
+source,month,rows_total,rows_with_issues,rows_without_issues,row_quality_rate
+alpha,2026-01,4,3,1,0.25
+alpha,2026-02,2,1,1,0.5
+beta,2026-01,4,2,2,0.5
+beta,2026-02,0,0,0,

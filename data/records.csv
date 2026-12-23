@@ -1,0 +1,11 @@
+source,month,record_id,product_code,status,amount
+alpha,2026-01,A01,PART-A,completed,100.00
+alpha,2026-01,A02,PART-A,cancelled,12.00
+alpha,2026-01,A02,PART-B,pending,20.00
+alpha,2026-01,A03,,completed,0
+alpha,2026-02,A01,PART-B,pending,42.00
+alpha,2026-02,A04,PART-A,unknown,-2
+beta,2026-01,B01,PART-B,cancelled,0
+beta,2026-01,B02,PART-C,completed,abc
+beta,2026-01,,PART-C,pending,15.00
+beta,2026-01,B04,PART-A,completed,40.00

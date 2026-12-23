@@ -1,0 +1,6 @@
+rule_id,description
+required_fields,"Nonblank record ID, product code, status and amount"
+unique_id,Record ID unique within source and month (all duplicate occurrences fail)
+status_domain,"Status is completed, pending or cancelled"
+valid_amount,Finite nonnegative decimal amount
+status_amount,Completed amount > 0; cancelled amount = 0

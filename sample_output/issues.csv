@@ -1,0 +1,10 @@
+source,month,input_line,record_id,rule_id,detail
+alpha,2026-01,3,A02,unique_id,duplicate record ID in source/month
+alpha,2026-01,3,A02,status_amount,status and amount inconsistent
+alpha,2026-01,4,A02,unique_id,duplicate record ID in source/month
+alpha,2026-01,5,A03,required_fields,missing: product_code
+alpha,2026-01,5,A03,status_amount,status and amount inconsistent
+alpha,2026-02,7,A04,status_domain,unsupported status
+alpha,2026-02,7,A04,valid_amount,invalid or negative amount
+beta,2026-01,9,B02,valid_amount,invalid or negative amount
+beta,2026-01,10,,required_fields,missing: record_id
