@@ -1,5 +1,7 @@
 # Data Quality KPI Lab
 
+[![Python tests](https://github.com/BRAHMAREDDY-MADDIREDDY/data-quality-kpi-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/BRAHMAREDDY-MADDIREDDY/data-quality-kpi-lab/actions/workflows/ci.yml)
+
 A reproducible, AI-assisted educational prototype for a fictional manufacturing organization's data-quality and business intelligence scorecard. It transforms monthly source records into a row-level issue log, weighted quality metrics, and CSV dimensions ready for import into a BI tool.
 
 **Provenance and scope:** This prototype was implemented with AI assistance for Brahma Reddy Maddireddy's learning portfolio. All source labels, product codes, records and financial-like amounts are fabricated for demonstration, not customer or employer records. It is not affiliated with Mersen or any other company. No Power BI Desktop or PBIX artifact has been executed or produced in this Linux environment.
@@ -52,7 +54,7 @@ The default fixture yields 10 records, 9 issues, 6 distinct affected rows, 20 ru
 
 Alpha January status/amount has 3 applicable rows, 2 fail, quality 33.3333%. Alpha February has no applicable status/amount rows: leave blank. Check the generated, committed [sample CSVs](sample_output/).
 
-13 local tests passed under Python 3.12.16; CLI output matches repeated deterministic generation byte-for-byte. The GitHub CI workflow is provided for Python 3.11 and 3.12; remote CI remains unverified until publishing.
+13 local tests passed under Python 3.12.16; CLI output matches repeated deterministic generation byte-for-byte. GitHub Actions passed on Python 3.11 and 3.12: [verified CI run](https://github.com/BRAHMAREDDY-MADDIREDDY/data-quality-kpi-lab/actions/runs/51394954150).
 
 ## Real-world limitations
 
