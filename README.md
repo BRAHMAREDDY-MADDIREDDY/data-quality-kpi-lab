@@ -2,7 +2,7 @@
 
 [![Python tests](https://github.com/BRAHMAREDDY-MADDIREDDY/data-quality-kpi-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/BRAHMAREDDY-MADDIREDDY/data-quality-kpi-lab/actions/workflows/ci.yml)
 
-A reproducible, AI-assisted educational prototype for a fictional manufacturing organization's data-quality and business intelligence scorecard. It transforms monthly source records into a row-level issue log, weighted quality metrics, and CSV dimensions ready for import into a BI tool.
+A reproducible educational prototype for a fictional manufacturing organization's data-quality and business intelligence scorecard. It transforms monthly source records into a row-level issue log, weighted quality metrics, and CSV dimensions ready for import into a BI tool.
 
 **Provenance and scope:** This prototype was implemented with AI assistance for Brahma Reddy Maddireddy's learning portfolio. All source labels, product codes, records and financial-like amounts are fabricated for demonstration, not customer or employer records. It is not affiliated with Mersen or any other company. No Power BI Desktop or PBIX artifact has been executed or produced in this Linux environment.
 
